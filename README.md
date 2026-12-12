@@ -34,6 +34,10 @@ The receiver reads the number in each message and reports gaps (possible packet 
 
 This part was a pair lab: the sender and the receiver ran on two laptops on the BTH wifi, and both sides captured the traffic in Wireshark.
 
+The receiver and the sender after a test run on one computer, with 600 messages at 20 per second:
+
+![UDP receiver and sender after 600 messages: all 600 received, no gaps and no reordering, real rate 19.9 messages per second](docs/udp-streaming.png)
+
 ### Results
 
 | Test | Result |
